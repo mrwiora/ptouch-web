@@ -1,0 +1,21 @@
+{
+  "name": "ptouch-web",
+  "version": "0.1.0",
+  "description": "Print from any web app to Brother P-touch label printers over Web Serial: batches, half-cuts, status and sharp QR codes",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["brother", "p-touch", "ptouch", "label", "printer", "web-serial", "qr"],
+  "sideEffects": false,
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" }
+  },
+  "types": "./dist/index.d.ts",
+  "files": ["dist", "LICENSE", "README.md"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test test/*.test.ts",
+    "prepack": "npm run build"
+  },
+  "devDependencies": { "typescript": "^7.1.2" }
+}
