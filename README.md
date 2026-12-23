@@ -1,5 +1,10 @@
 # ptouch-web
 
+> **Thank you** to [the78mole](https://github.com/the78mole) (Daniel Glaser) for
+> [ptouch-webapp](https://github.com/the78mole/ptouch-webapp). It showed how to talk
+> to these printers from a browser, and the protocol and serial code here derive
+> from it (MIT). Without his work, this library would not have been possible.
+
 Print to Brother P-touch label printers from any web app, over USB or Bluetooth.
 No dependencies, no backend, no framework.
 
@@ -61,10 +66,3 @@ npm run build
 
 `test/reference` holds the original ptouch-webapp protocol code. The tests check
 that jobs are byte-identical to it, because that code is proven on real hardware.
-
-## Thank you
-
-A big thank you to [the78mole](https://github.com/the78mole) (Daniel Glaser) for
-[ptouch-webapp](https://github.com/the78mole/ptouch-webapp). It showed how to talk
-to these printers from a browser, and the protocol and serial code here derive
-from it (MIT). Without his work, this library would not have been possible.
